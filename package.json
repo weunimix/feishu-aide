@@ -59,7 +59,7 @@
   },
   "dependencies": {
     "@deepseek-ai/schemastery": "3.18.1",
-    "@larksuiteoapi/node-sdk": "^1.76.0"
+    "@larksuiteoapi/node-sdk": "^1.77.0"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.5",
